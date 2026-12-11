@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="pso1-online/pso1-online.vcxproj" Id="8b1ac574-cabc-4e4b-be1a-37683a201424" />
+</Solution>
